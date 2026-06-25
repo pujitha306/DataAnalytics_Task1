@@ -1,0 +1,16 @@
+Order ID,Customer Name,Product,Quantity,Price,Order Date
+1001,Rahul,Laptop,1.0,55000,2026-05-01
+1002,Priya,Mouse,2.0,500,2026-05-02
+1003,Amit,Keyboard,1.0,1200,2026-05-03
+1004,Sneha,Monitor,1.0,12000,2026-05-04
+1005,Kiran,Laptop,1.0,55000,2026-05-05
+1006,Anjali,Headphones,2.0,1500,2026-05-06
+1007,Ravi,Mouse,3.0,500,2026-05-07
+1008,Pooja,Keyboard,2.0,1200,2026-05-08
+1009,Vikram,Monitor,1.0,12000,2026-05-09
+1010,Neha,Laptop,1.0,55000,2026-05-10
+1011,Rahul,Laptop,1.0,55000,2026-05-01
+1012,Anu,Mouse,,500,2026-05-11
+1013,Karthik,Keyboard,2.0,1200,
+1014,Divya,Headphones,1.0,1500,2026-05-12
+1015,Surya,Monitor,1.0,12000,2026-05-13
